@@ -37,16 +37,19 @@ const EN = {
 
   "hero.eyebrow": "Gran Alacant · Alicante · 7 days a week",
   "hero.title": 'Rent the <span class="neon">Honda CB500X</span> by the hour or by the day',
-  "hero.lead": "Full riding gear for two, panniers, top case and mileage included. Book and pay from your phone, and we bring the bike wherever you are or you pick it up in Gran Alacant. Every day of the week.",
+  "hero.lead": "Full riding gear for two, panniers and top case. <strong>Everything is handled remotely in our mobile app</strong>: when you arrive the bike is ready, we do a quick inspection together and you hit the road. Pick it up in Gran Alacant or we bring it wherever you want.",
   "hero.ctaWa": "Book on WhatsApp",
   "hero.ctaCall": "Call",
   "hero.b1": "Certified gear for 2",
-  "hero.b2": "Mileage included",
+  "hero.b2": "Everything in the app",
   "hero.b3": "Delivery or pick-up in Gran Alacant",
   "flow.1": "WhatsApp",
   "flow.2": "Book & pay in the app",
   "flow.3": "Pick-up in Gran Alacant, or home delivery wherever you want",
-  "hero.b4": "Open 7/7",
+  "flow.4": "Quick inspection and ride!",
+  "call.label": "WhatsApp & calls",
+  "call.sub": "Available 7/7 · Fast replies",
+  "hero.b4": "Available 7/7",
   "hero.b5": "Insurance included",
   "hero.b6": "No deposit",
   "nodep.stamp": "No deposit",
@@ -79,8 +82,8 @@ const EN = {
   "inc.f1.p": "2 helmets, 2 jackets and 2 pairs of gloves for you and your passenger. All certified and cleaned regularly.",
   "inc.f2.t": "Panniers & top case",
   "inc.f2.p": "Large storage capacity for luggage, shopping or a beach day.",
-  "inc.f3.t": "Mileage included",
-  "inc.f3.p": "Kilometres are included in the price. No surprises when you return it.",
+  "inc.f3.t": "Everything in the app",
+  "inc.f3.p": "Booking, insurance and payment done remotely from your phone. When you pick up the bike, everything is ready: no paperwork, no waiting.",
   "inc.f4.t": "Delivery & pick-up",
   "inc.f4.p": "We bring the bike by van wherever you want and collect it when you are done.",
   "inc.f5.t": "Available 7/7",
@@ -105,7 +108,7 @@ const EN = {
   "prices.text": "A few hours, a day or your whole stay. Tell us when and for how long and we will send you the price right away.",
   "plan.ask": "Ask us",
   "plan.equip": "Gear for 2",
-  "plan.km": "Mileage included",
+  "plan.app": "Managed in the app",
   "plan.ins": "Insurance to suit you",
   "plan.btn": "Get a price",
   "plan1.title": "Hourly",
@@ -119,26 +122,55 @@ const EN = {
   "plan3.l3": "Panniers and top case for touring",
 
   "how.eyebrow": "How to book",
-  "how.title": "Three steps and you ride",
+  "how.title": "All from your phone, then ride",
+  "app.title": "100% remote, in the app",
+  "app.text": "Booking, insurance and payment are handled in our mobile app, wherever you are. When you arrive the bike is ready and waiting: we inspect it together in a few minutes and you hit the road.",
   "how.s1.title": "Message us on WhatsApp",
   "how.s1.text": "Tell us when and for how long you would like to rent the bike. We confirm availability and price within minutes.",
-  "how.s2.title": "Book and pay on your phone",
-  "how.s2.text": "We send you the link to our app: book, choose your insurance and pay in a few taps, all from your phone.",
-  "how.s3.title": "Delivery or pick-up",
-  "how.s3.text": "We bring the bike with all the gear wherever you are, or you pick it up in Gran Alacant. Enjoy the Costa Blanca!",
+  "how.s2.title": "Everything remote, in the app",
+  "how.s2.text": "We send you the link to our app: book, choose your insurance and pay from your phone. No paperwork at handover.",
+  "how.s3.title": "Ready when you arrive",
+  "how.s3.text": "The bike is waiting for you, prepared with gear for 2, panniers and top case. Pick it up in Gran Alacant or we bring it wherever you want.",
+  "how.s4.title": "Inspection and ride",
+  "how.s4.text": "We check the bike together in a few minutes and that's it: you are ready for the road. Enjoy the Costa Blanca!",
 
   "routes.eyebrow": "Routes",
   "routes.title": "Ideas for your ride",
-  "routes.text": "From Gran Alacant, the sea, the mountains and even the islands are within reach. A few of our favourites, and much more:",
+  "routes.text": "Sea, mountains, historic villages and nature: from Gran Alacant it is all within reach. Pick what you fancy:",
   "routes.short": "Short ride",
   "routes.half": "Half day",
   "routes.full": "Full day",
   "routes.multi": "Several days",
+  "rf.all": "All",
+  "rf.costa": "Coast & beaches",
+  "rf.cultura": "Culture & villages",
+  "rf.natura": "Nature & bends",
+  "rf.escapada": "Getaways",
+  "rc.costa": "Coast",
+  "rc.cultura": "Culture",
+  "rc.natura": "Nature",
+  "rc.escapada": "Getaway",
   "routes.r1": "Flamingos, pink salt flats, a lighthouse and beaches minutes from Gran Alacant.",
-  "routes.r2": "Coastal road with Mediterranean views, through Villajoyosa.",
-  "routes.r3": "Mountain bends up to a village perched on the rock, with its turquoise reservoir.",
-  "routes.r4": "Mountain passes, the home of turrón nougat and Alcoy's old town between bridges.",
-  "routes.r5": "The Montgó, the castle and the harbour, stopping in Altea and Calpe along the coast.",
+  "routes.elche": "The Palm Grove, a UNESCO World Heritage Site, the Huerto del Cura garden and the Basilica of Santa María, 20 minutes from Gran Alacant.",
+  "routes.t.stb": "Santa Bárbara Castle",
+  "routes.stb": "Ride up to the castle on Mount Benacantil, with views over the whole bay of Alicante, then stroll through the Santa Cruz quarter and the Explanada.",
+  "routes.t.tab": "Tabarca Island",
+  "routes.tab": "Leave the bike at Santa Pola harbour and take the boat to the small walled island: crystal-clear coves, a marine reserve and fish caldero.",
+  "routes.torre": "The pink lagoon, the seafront promenade and the coves of Orihuela Costa, along the southern coast road.",
+  "routes.ori": "The cathedral, the Santo Domingo college and an old town full of churches and palaces, at the foot of the sierra.",
+  "routes.nov": "The Sanctuary of La Magdalena, a modernist church inspired by Gaudí, next to La Mola castle and the Modernist House Museum.",
+  "routes.t.can": "Canelobre Caves",
+  "routes.can": "A winding road through the Cabeçó d'Or range to a cave with one of the highest natural vaults in Spain.",
+  "routes.r2": "Colourful houses by the sea, the Valor Chocolate Museum and the coast road to Benidorm.",
+  "routes.algar": "Waterfalls and turquoise pools in Callosa d'en Sarrià. Bring a swimsuit in summer and combine it with nearby Guadalest.",
+  "routes.r3": "Mountain bends up to a village perched on the rock, with its castle and turquoise reservoir.",
+  "routes.altea": "Altea's white old town and its blue-domed church, and the Peñón de Ifach rock in Calpe.",
+  "routes.rates": "A biker favourite: bends between Parcent and Tàrbena with sea views, and the Vall de Laguart right next to it.",
+  "routes.r4": "Mountain passes, the home of turrón nougat and Alcoy's old town between bridges. The Font Roja natural park is close by.",
+  "routes.vil": "Two medieval castles above their villages and the Treasure of Villena, Bronze Age gold jewellery, in the local museum.",
+  "routes.boc": "A medieval village hanging over the rock, with the Covetes dels Moros cave dwellings and a bullring carved into the stone.",
+  "routes.t.den": "Dénia · Xàbia",
+  "routes.r5": "Dénia's castle and the Montgó, Cape San Antonio and the coves of Xàbia (Jávea).",
   "routes.r6": "Take the bike on the ferry from Dénia and discover Ibiza or Mallorca on two wheels.",
 
   "faq.eyebrow": "FAQ",
@@ -152,9 +184,9 @@ const EN = {
   "faq.q4": "Can you deliver the bike?",
   "faq.a4": "Yes. Our vans deliver and collect the bike wherever you want in the Gran Alacant and Alicante area. If you prefer, you can also pick it up directly in Gran Alacant.",
   "faq.q8": "How do I book and pay?",
-  "faq.a8": "All from your phone. After chatting on WhatsApp we send you the link to our app, where you complete the booking and payment in a few minutes.",
-  "faq.q5": "Is mileage included?",
-  "faq.a5": "Yes, mileage is included in the rental price.",
+  "faq.a8": "All from your phone, remotely. After chatting on WhatsApp we send you the link to our app, where you book, choose your insurance and pay in a few minutes. No paperwork when you pick up the bike.",
+  "faq.q5": "How long does the pick-up take?",
+  "faq.a5": "Just a few minutes. Since everything is handled beforehand in the app, the bike is ready when you arrive: we do a quick inspection together and you can hit the road.",
   "faq.q7": "Is insurance included?",
   "faq.a7": "Yes, insurance is included in the rental. We also offer several insurance options so you can choose the cover that best fits your needs and your budget. We explain them on WhatsApp.",
   "faq.q6": "How do I book?",
@@ -176,7 +208,7 @@ const EN = {
 
 const META_EN = {
   title: "ALC Moto Rent | Honda CB500X rental in Gran Alacant and Alicante",
-  description: "Rent a Honda CB500X 2022 by the hour or by the day in Gran Alacant and Alicante. Gear for 2, panniers, top case and mileage included. Delivery and pick-up wherever you want, 7 days a week."
+  description: "Rent a Honda CB500X 2022 by the hour or by the day in Gran Alacant and Alicante. Gear for 2, panniers and top case. Everything handled remotely in our app. Pick-up in Gran Alacant or delivery wherever you want, 7 days a week."
 };
 
 /* =========================================================
@@ -277,6 +309,20 @@ const META_EN = {
   } else {
     reveals.forEach(function (el) { el.classList.add("visible"); });
   }
+
+  // Rutas: filtros
+  const chips = document.querySelectorAll(".route-filters .chip");
+  chips.forEach(function (b) {
+    b.addEventListener("click", function () {
+      const f = b.dataset.filter;
+      chips.forEach(function (c) { c.setAttribute("aria-pressed", String(c === b)); });
+      document.querySelectorAll(".route[data-cat]").forEach(function (r) {
+        const show = f === "all" || r.dataset.cat === f;
+        r.hidden = !show;
+        if (show) r.classList.add("visible");
+      });
+    });
+  });
 
   // Galería: ver foto en grande
   const lb = document.getElementById("lightbox");
