@@ -1,6 +1,6 @@
 # ALC Moto Rent - site vitrine
 
-Site statique (HTML + CSS + JS), sans build, sans dépendance. Espagnol / anglais.
+Site statique (HTML + CSS + JS), sans build, sans dépendance. Espagnol / anglais / français.
 
 ## Structure
 
@@ -8,8 +8,9 @@ Site statique (HTML + CSS + JS), sans build, sans dépendance. Espagnol / anglai
 alc-moto-rent/
 ├── index.html      Page unique + tous les textes en ESPAGNOL
 ├── css/style.css   Design (couleurs en haut du fichier, variable --neon)
-├── js/main.js      Numéro de téléphone + textes en ANGLAIS + logique
-├── img/            photos + favicon.svg
+├── js/main.js      Numéro de téléphone + textes en ANGLAIS et FRANÇAIS + logique
+├── img/            photos, logo, drapeaux, favicon.svg
+├── video/          3 vidéos (section En ruta) + leurs images d'aperçu
 └── README.md
 ```
 
@@ -22,19 +23,21 @@ alc-moto-rent/
    Numéro actuel : +34 628 52 70 35.
 2. **Prix** : pour l'instant "Consúltanos / Ask us" (section Alquiler). Pour afficher un prix, remplace ce texte dans `index.html` et dans `js/main.js` (clé `plan.ask`).
 3. **Réseaux sociaux (TikTok, Instagram, Facebook)** : en haut de `js/main.js`, bloc `social`. Colle le lien complet de chaque profil. Une icône sans lien ne s'affiche pas.
-4. **Textes** : espagnol dans `index.html`, anglais dans `js/main.js` (même clé `data-i18n`).
-   Espagnol dans `index.html`, anglais dans `js/main.js` (même clé `data-i18n`).
+4. **Textes** : espagnol dans `index.html`, anglais (bloc `EN`) et français (bloc `FR`) dans `js/main.js`, même clé `data-i18n`.
 
-## Photos
+## Photos et vidéos
 
-- `img/cb500x.jpg` : photo de l'accueil + galerie (vue avant)
-- `img/cb500x-maletas.jpg` : section "La moto" + galerie (valises et top case)
-- `img/flyer.jpg` : flyer, dans la galerie
-- `img/cb500x-furgoneta.jpg` : section livraison + galerie (moto devant le fourgon)
+- `img/moto-costa.jpg` : photo de l'accueil
+- `img/moto-lateral.jpg` : section "La moto" (format paysage 4:3)
+- `img/moto-piloto.jpg` : section livraison
+- `img/moto-ruta.jpg`, `img/moto-atardecer.jpg`, `img/moto-detalle.jpg`, `img/moto-gasolinera.jpg` : bandeau "En ruta" (clic = agrandir)
+- `video/ruta1.mp4`, `ruta2.mp4`, `ruta3.mp4` : vidéos du bandeau "En ruta" (lecture auto sans son, bouton son), `ruta1-3.jpg` = image d'aperçu
 - `img/logo-white.png` : logo en blanc pour le fond sombre (menu, accueil, contact, pied de page)
 - `img/logo.png` : logo original en noir (pour impression ou fond clair)
+- `img/flag-es.svg`, `flag-gb.svg`, `flag-fr.svg` : drapeaux du choix de langue
+
 Plaques d'immatriculation floutées. Pour changer une photo, remplace le fichier en gardant le même nom
-(format portrait 3:4, environ 1200 x 1600 px, moins de 400 Ko).
+(environ 1600 px de large max, moins de 500 Ko). Vidéos : MP4 H.264, courtes (moins de 5 Mo chacune).
 
 ## Tester en local
 
@@ -61,4 +64,4 @@ Chaque `git push` met le site à jour automatiquement. Pour un domaine perso (ex
 
 ## Lien direct en anglais
 
-`https://ton-site.com/?lang=en` ouvre le site directement en anglais (pratique pour Google Ads ou les réseaux sociaux).
+`https://ton-site.com/?lang=en` ouvre le site directement en anglais, `?lang=fr` en français (pratique pour Google Ads ou les réseaux sociaux).
